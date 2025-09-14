@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой Telegram Бот - GitHub Pages</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 0;
+            color: white;
+        }
+        
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        @media (max-width: 768px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .card h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+        
+        .feature-list {
+            list-style: none;
+        }
+        
+        .feature-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+        }
+        
+        .feature-list li:before {
+            content: "✅";
+            margin-right: 10px;
+            font-size: 1.2em;
+        }
+        
+        .code-block {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+            overflow-x: auto;
+            margin: 20px 0;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            margin: 10px 0;
+            transition: all 0.3s ease;
+        }
+        
+        .btn:hover {
+            background: #5a67d8;
+            transform: scale(1.05);
+        }
+        
+        .instructions {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            margin: 40px 0;
+        }
+        
+        .instructions h2 {
+            color: #667eea;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .step {
+            margin: 25px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .step-number {
+            background: #667eea;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: white;
+            margin-top: 40px;
+        }
+        
+        .telegram-btn {
+            background: #0088cc;
+            margin-left: 10px;
+        }
+        
+        .telegram-btn:hover {
+            background: #006699;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🤖 Мой Telegram Бот</h1>
+            <p>Сайт размещен на GitHub Pages</p>
+        </header>
+
+        <div class="main-content">
+            <div class="card">
+                <h2>О проекте</h2>
+                <p>Этот сайт создан для моего Telegram-бота и размещен на GitHub Pages.</p>
+                <div class="feature-list">
+                    <li>Полностью адаптивный дизайн</li>
+                    <li>Быстрая загрузка</li>
+                    <li>Бесплатный хостинг</li>
+                    <li>Поддержка iPhone/iOS</li>
+                    <li>Интеграция с Telegram Web App</li>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Технологии</h2>
+                <p>В проекте используются:</p>
+                <div class="feature-list">
+                    <li>HTML5 + CSS3</li>
+                    <li>JavaScript</li>
+                    <li>Telegram Web App API</li>
+                    <li>GitHub Pages</li>
+                    <li>Python для бота</li>
+                </div>
+            </div>
+        </div>
+
+        <div class="instructions">
+            <h2>🚀 Как использовать</h2>
+            
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Скачайте файлы</h3>
+                <p>Сохраните этот код как <code>index.html</code> в вашем репозитории</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Настройте GitHub Pages</h3>
+                <p>В настройках репозитория включите GitHub Pages для ветки main</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Добавьте в бота</h3>
+                <div class="code-block">
+// Код для Python бота<br>
+async def start_command(update: Update, context: ContextTypes.DEFAULT_TYPE):<br>
+&nbsp;&nbsp;&nbsp;&nbsp;website_url = "https://ваш-логин.github.io/ваш-репозиторий"<br>
+&nbsp;&nbsp;&nbsp;&nbsp;await update.message.reply_text(f"Сайт: {website_url}")
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin: 40px 0;">
+            <a href="https://github.com" class="btn" target="_blank">📂 GitHub</a>
+            <a href="https://t.me/your_bot" class="btn telegram-btn" target="_blank">📱 Telegram Бот</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2024 Мой Telegram Бот. Размещено на GitHub Pages</p>
+        <p>Связь: @your_telegram</p>
+    </footer>
+
+    <script>
+        // Простой JavaScript для интерактивности
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Сайт загружен!');
+            
+            // Анимация появления элементов
+            const cards = document.querySelectorAll('.card');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                setTimeout(() => {
+                    card.style.transition = 'all 0.6s ease';
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, index * 200);
+            });
+        });
+    </script>
+</body>
+</html>
